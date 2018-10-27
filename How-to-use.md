@@ -11,35 +11,37 @@
 
 Примеры генерируемых программ:
 
-Входные данные: 1 4 5 5 << >> * - + & |
+Входные данные: 1 4 5 4 << >> * - + & |
 ```
 #include <stdio.h>
 
 int main() {
     unsigned int a = 3;
-    unsigned int b = 8;
-    unsigned int c = 19;
-    unsigned int d;
-    a = 4 << 1 & 16;
-    b = b | (b << (a + c) & 2) >> c;
-    c = c << 6;
-    d = 14 * (5 + (15 - 8));
+    unsigned int b = 18;
+    unsigned int c, d;
+    d = b & (a * a);
+    d = b & 12 - 11;
+    b = a * (b << 16);
+    d = b + d;
+    b = b >> a & d;
     return 0;
 }
 ```
-Неправильный пример
 
-Входные данные: 1 3 6 5 << >> * - + & |
+Входные данные: 1 4 7 6 << >> * - + & |
 ```
 #include <stdio.h>
 
 int main() {
-    unsigned int a = 8;
-    unsigned int b = 2;
-    unsigned int c;
-    a = 11 >> 19 + b;
-    b = a & b;
-    c = a & b;
+    unsigned int a = 1;
+    unsigned int b, c, d;
+    a = a | 14;
+    c = 7 & (a * a);
+    a = c + 9 * 16 | 10;
+    b = 4 - (a - 12 & (c * c));
+    a = b + c << 3;
+    b = a * b;
+    d = 14 >> (b & (9 | 5) | a);
     return 0;
 }
 ```
