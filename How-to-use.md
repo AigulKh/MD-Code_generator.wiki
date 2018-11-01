@@ -1,3 +1,6 @@
+### Установка:
+https://kotlinlang.org/docs/tutorials/command-line.html
+
 ### Запуск:
 Для запуска через командную строку введите (находясь в src):
 ```
