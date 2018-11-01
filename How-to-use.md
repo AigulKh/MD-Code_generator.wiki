@@ -1,5 +1,5 @@
 ### Запуск:
-Для запуска через командную строку введите команды (находясь в src):
+Для запуска через командную строку введите (находясь в src):
 ```
 kotlinc generate.kt -include-runtime -d generate.jar
 java -jar generate.jar
