@@ -1,4 +1,5 @@
 ### Установка:
+https://www.digitalocean.com/community/tutorials/java-ubuntu-apt-get-ru
 https://kotlinlang.org/docs/tutorials/command-line.html
 
 ### Запуск:
