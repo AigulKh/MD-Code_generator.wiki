@@ -36,7 +36,7 @@ java -jar generate.jar
 Входные данные: 
 ```
 task number: 1
-number of arguments: 4
+number of variable: 4
 number of lines: 10
 number of operations: 5
 number of output instructions: 4
@@ -79,7 +79,7 @@ int main() {
 Входные данные: 
 ```
 task number: 1
-number of arguments: 4
+number of variable: 4
 number of lines: 7
 number of operations: 6
 number of output instructions: 1
@@ -109,6 +109,49 @@ int main() {
     a = a | c & (d & 15);
     d = d + 16;
     printf("%i\n", b);
+    return 0;
+}
+```
+
+
+Входные данные:
+```
+task number: 1
+number of variable: 1
+number of lines: 10
+number of operations: 5
+number of output instructions: 4
+enable variable override: 1
+math operation: <<
+math operation: >>
+math operation: *
+math operation: -
+math operation: +
+math operation: &
+math operation: |
+math operation: .
+```
+
+Сгенерированная программа:
+```
+#include <stdio.h>
+
+int main() {
+    unsigned int a = 7;
+    a = 14 << (a >> (15 * a) - 5);
+    a = 2 >> a;
+    a = 9 | (11 & (17 >> a) + a) & 13;
+    printf("%i\n", a);
+    a = a + a + a;
+    a = 18 - 10;
+    a = 8 * (a & 14 + a) + a;
+    printf("%i\n", a);
+    a = 17 << (12 << (a << a) * a);
+    a = a | (14 + (a + 12) - 12) & a;
+    a = a >> 15 >> 2;
+    printf("%i\n", a);
+    a = a >> (9 >> (a * a) | a) | 15;
+    printf("%i\n", a);
     return 0;
 }
 ```
