@@ -1,17 +1,26 @@
-### Установка:
+## Установка
 https://www.digitalocean.com/community/tutorials/java-ubuntu-apt-get-ru
 
 https://kotlinlang.org/docs/tutorials/command-line.html
 
 ***
 
-### Запуск:
-Для запуска через командную строку введите (находясь в src):
+## Запуск
+### Запуск bash скрипта:
+Для запуска через командную строку введите (находясь в Code_generate):
+> ./run.sh
+
+Сгенерированная программа выводится в терминал, так же сохраняется в директории Code_generate (func.c), затем запускается, в терминале выводятся результаты работы программы.
+
+Входные данные можно менять в run.sh в 3 строке (java -jar generate.jar '_<параметры программы>_')
+
+### Запуск kotlin приложения:
+Для запуска через командную строку введите (находясь в Code_generate):
 ```
-kotlinc generate.kt -include-runtime -d generate.jar
-java -jar generate.jar <параметры программы>
+kotlinc src/generate.kt -include-runtime -d generate.jar
+java -jar generate.jar '_<параметры программы>_'
 ```
-Сгенерированная программа выводится в терминал, так же сохраняется в директории src (например func_2018-11-01_02:57:48.c).
+Сгенерированная программа выводится в терминал, так же сохраняется в директории Code_generate (func.c).
 
 ***
 
@@ -28,9 +37,11 @@ java -jar generate.jar <параметры программы>
 
 ***
 
-### Примеры генерируемых программ:
+## Примеры генерируемых программ:
 
 ![](https://pp.userapi.com/c849336/v849336568/cc713/MG1Tp9KRX64.jpg)
+
+![](https://pp.userapi.com/c844417/v844417038/14c9fb/vteKyNWknbQ.jpg)
 
 Запуск программы: 
 ```
