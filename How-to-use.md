@@ -18,7 +18,7 @@ https://kotlinlang.org/docs/tutorials/command-line.html
 Для запуска через командную строку введите (находясь в Code_generate):
 ```
 kotlinc src/generate.kt -include-runtime -d generate.jar
-java -jar generate.jar '_<параметры программы>_'
+java -jar generate.jar '<параметры программы>'
 ```
 Сгенерированная программа выводится в терминал, так же сохраняется в директории Code_generate (func.c).
 
