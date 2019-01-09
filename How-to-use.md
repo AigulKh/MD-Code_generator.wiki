@@ -39,9 +39,9 @@ java -jar generate.jar '<параметры программы>'
 
 ## Примеры генерируемых программ:
 
-![](https://pp.userapi.com/c849336/v849336568/cc713/MG1Tp9KRX64.jpg)
+![](https://pp.userapi.com/c845123/v845123773/17230e/vvhpV6UkJ4E.jpg)
 
-![](https://pp.userapi.com/c844417/v844417038/14c9fb/vteKyNWknbQ.jpg)
+![](https://pp.userapi.com/c845417/v845417773/176fb2/QL-bMILQGD4.jpg)
 
 Запуск программы: 
 ```
@@ -54,23 +54,21 @@ java -jar generate.jar '1 4 10 5 4 1 << >> | & * - +'
 
 int main() {
     unsigned int a = 18;
-    unsigned int b = 4;
-    unsigned int c = 11;
-    unsigned int d;
-    c = b * (b - c + 15) - c;
-    d = 12 & (2 << c * b) >> a;
-    a = 8 << b;
+    unsigned int b, c, d;
+    d = a << 17;
+    d = a >> 8;
+    b = d << 2;
+    printf("%i\n", b);
+    c = 11 * (19 - a);
+    d = 9 + a >> 1;
+    a = d >> 15;
     printf("%i\n", a);
-    d = 2 >> 5;
-    b = 19 * (d - (d << c)) << 2;
-    c = a + 1 & 15;
-    printf("%i\n", a);
-    a = a * 2;
-    d = 2 - (3 - a * 3) - b;
-    a = c | (8 >> (11 & c) - c) | d;
+    a = 12 << 12;
+    c = a & (10 & (4 - d) - b);
+    d = 11 + (b | (c & b) | a);
     printf("%i\n", d);
-    a = c - d;
-    printf("%i\n", d);
+    a = 4 | (2 >> 3) >> 16;
+    printf("%i\n", b);
     return 0;
 }
 ```
@@ -85,17 +83,16 @@ java -jar generate.jar '1 4 7 6 1 0 << >> | & * - +'
 #include <stdio.h>
 
 int main() {
-    unsigned int a = 14;
-    unsigned int b = 7;
-    unsigned int c, d;
-    c = b << 19;
-    d = 8 & 10;
-    d = d + 10;
-    b = b + (c * (6 + a) + 12) + c;
-    c = c + (4 << b);
-    c = c | (5 << (c + (c + b)));
-    c = c - (2 - d);
-    printf("%i\n", a);
+    unsigned int a = 4;
+    unsigned int b, c, d;
+    b = a >> 13;
+    d = 2 >> 9;
+    b = b + (b << 4);
+    a = a + a;
+    a = a * b << 1;
+    d = d & 14 << 2;
+    a = a - a & (2 | d) - 3;
+    printf("%i\n", b);
     return 0;
 }
 ```
@@ -112,19 +109,19 @@ java -jar generate.jar '1 1 10 5 4 1 << >> | & * - +'
 
 int main() {
     unsigned int a = 13;
-    a = 2 + 8;
-    a = 18 >> (9 & (a & 5)) - 2;
-    a = a & a * a;
+    a = 7 + a;
+    a = 13 * (a >> 3) << 9;
+    a = 4 << 6;
     printf("%i\n", a);
-    a = a & 4;
-    a = a >> 11;
-    a = a << 8 | a;
+    a = a + 11;
+    a = a & (16 * (a - a)) - a;
+    a = a - 8;
     printf("%i\n", a);
-    a = 2 | 5 | 13;
-    a = 8 * 10;
-    a = a - a;
+    a = a + (19 + (a << 4) + a);
+    a = a - 1 & 7;
+    a = 8 << 19;
     printf("%i\n", a);
-    a = a + (a | (5 + 4) * 9) | a;
+    a = a | a;
     printf("%i\n", a);
     return 0;
 }
