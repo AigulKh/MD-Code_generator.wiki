@@ -28,6 +28,7 @@ java -jar generate.jar '<параметры программы>'
 * порядковый номер задания (пока что 1);
 
 Для первого задания:
+* rand seed;
 * количество переменных;
 * количество строк-выражений;
 * количество аргументов в строке-выражении (от 2 до введённого значения);
@@ -39,13 +40,9 @@ java -jar generate.jar '<параметры программы>'
 
 ## Примеры генерируемых программ:
 
-![](https://pp.userapi.com/c845123/v845123773/17230e/vvhpV6UkJ4E.jpg)
-
-![](https://pp.userapi.com/c845417/v845417773/176fb2/QL-bMILQGD4.jpg)
-
 Запуск программы: 
 ```
-java -jar generate.jar '1 4 10 5 4 1 << >> | & * - +'
+java -jar generate.jar '1 42 1 1 2 1 1 +'
 ```
 
 Сгенерированная программа:
@@ -53,54 +50,42 @@ java -jar generate.jar '1 4 10 5 4 1 << >> | & * - +'
 #include <stdio.h>
 
 int main() {
-    unsigned int a = 18;
-    unsigned int b, c, d;
-    d = a << 17;
-    d = a >> 8;
-    b = d << 2;
-    printf("%i\n", b);
-    c = 11 * (19 - a);
-    d = 9 + a >> 1;
-    a = d >> 15;
-    printf("%i\n", a);
-    a = 12 << 12;
-    c = a & (10 & (4 - d) - b);
-    d = 11 + (b | (c & b) | a);
-    printf("%i\n", d);
-    a = 4 | (2 >> 3) >> 16;
-    printf("%i\n", b);
-    return 0;
-}
-```
-
-Запуск программы: 
-```
-java -jar generate.jar '1 4 7 6 1 0 << >> | & * - +'
-```
-
-Сгенерированная программа:
-```
-#include <stdio.h>
-
-int main() {
-    unsigned int a = 4;
-    unsigned int b, c, d;
-    b = a >> 13;
-    d = 2 >> 9;
-    b = b + (b << 4);
+    unsigned int a = 10;
     a = a + a;
-    a = a * b << 1;
-    d = d & 14 << 2;
-    a = a - a & (2 | d) - 3;
-    printf("%i\n", b);
+    printf("%i\n", a);
     return 0;
 }
+20
+```
+
+Запуск программы: 
+```
+java -jar generate.jar '1 0 3 5 3 1 0 + * - / | & << >>'
+```
+
+Сгенерированная программа:
+```
+#include <stdio.h>
+
+int main() {
+    unsigned int a = 0;
+    unsigned int b = 8;
+    unsigned int c;
+    a = a & b;
+    b = b << 7;
+    c = a * 6;
+    a = a | c;
+    c = c & 8;
+    printf("%i\n", c);
+    return 0;
+}
+0
 ```
 
 
 Запуск программы:
 ```
-java -jar generate.jar '1 1 10 5 4 1 << >> | & * - +'
+java -jar generate.jar '1 73 7 5 5 4 1 >> | & * - +'
 ```
 
 Сгенерированная программа:
@@ -108,21 +93,20 @@ java -jar generate.jar '1 1 10 5 4 1 << >> | & * - +'
 #include <stdio.h>
 
 int main() {
-    unsigned int a = 13;
-    a = 7 + a;
-    a = 13 * (a >> 3) << 9;
-    a = 4 << 6;
-    printf("%i\n", a);
-    a = a + 11;
-    a = a & (16 * (a - a)) - a;
-    a = a - 8;
-    printf("%i\n", a);
-    a = a + (19 + (a << 4) + a);
-    a = a - 1 & 7;
-    a = 8 << 19;
-    printf("%i\n", a);
+    unsigned int a = 5;
+    unsigned int b = 10;
+    unsigned int c, d, e, f, g;
     a = a | a;
+    g = 9 >> 10;
     printf("%i\n", a);
+    b = 6 - (g + (a | b) & b) & g;
+    f = 10 >> 10;
+    printf("%i\n", a);
+    a = 19 & g;
+    printf("%i\n", g);
     return 0;
 }
+5
+5
+0
 ```
