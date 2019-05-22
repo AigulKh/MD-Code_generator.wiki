@@ -1,21 +1,29 @@
 ## Установка
+
+Для использования данного инструмента потребуется установка Java, Kotlin, а так же clang-format.
+
+Установка Java по ссылке: 
 https://www.digitalocean.com/community/tutorials/java-ubuntu-apt-get-ru
 
+Установка Kotlin по ссылке:
 https://kotlinlang.org/docs/tutorials/command-line.html
+
+Установка clang-format через терминал:
+> sudo apt install clang-format
 
 ***
 
 ## Запуск
 ### Запуск bash скрипта:
-Для запуска через командную строку введите (находясь в Code_generate):
+Запустите bash скрипт через терминал:
 > ./run.sh
 
 Сгенерированная программа выводится в терминал, так же сохраняется в директории Code_generate (func.c), затем запускается, в терминале выводятся результаты работы программы.
 
-Входные данные можно менять в run.sh в 3 строке (java -jar generate.jar '_<параметры программы>_')
+Входные данные можно менять в run.sh в # строке (java -jar generate.jar '_<параметры программы>_')
 
 ### Запуск kotlin приложения:
-Для запуска через командную строку введите (находясь в Code_generate):
+Скомпилируйте и запустите kotlin приложение через терминал:
 ```
 kotlinc src/generate.kt -include-runtime -d generate.jar
 java -jar generate.jar '<параметры программы>'
@@ -46,78 +54,4 @@ java -jar generate.jar '<параметры программы>'
 
 ## Примеры генерируемых программ:
 
-Запуск программы: 
-```
-java -jar generate.jar '1 42 1 1 2 1 1 +'
-```
-
-Сгенерированная программа:
-```
-#include <stdio.h>
-
-int main() {
-    unsigned int a = 10;
-    a = a + a;
-    printf("%i\n", a);
-    return 0;
-}
-20
-```
-
-Запуск программы: 
-```
-java -jar generate.jar '1 0 3 5 3 1 0 + * | & << >>'
-```
-
-Сгенерированная программа:
-```
-#include <stdio.h>
-
-int main() {
-    unsigned int a = 5;
-    unsigned int b = 2;
-    unsigned int c;
-    a = a + b;
-    b = b << 1;
-    c = a * 5;
-    a = a >> 2;
-    c = c >> 6;
-    printf("%i\n", c);
-    return 0;
-}
-0
-```
-
-
-Запуск программы:
-```
-java -jar generate.jar '1 19 1 10 5 4 1 << >> | & * +'
-```
-
-Сгенерированная программа:
-```
-#include <stdio.h>
-
-int main() {
-    unsigned int a = 5;
-    a = a + 6 | a;
-    a = a | a << 3;
-    a = a * (3 + (1 | a) & 5) | 6;
-    printf("%i\n", a);
-    a = 3 * (a * 4 << 3) & 5;
-    a = a * (a * a) << 5;
-    a = 1 * 4 & 5;
-    printf("%i\n", a);
-    a = a * a | a;
-    a = 5 & (1 << 5);
-    a = a * a | 4;
-    printf("%i\n", a);
-    a = a * (a >> 5) >> 3;
-    printf("%i\n", a);
-    return 0;
-}
-6
-4
-4
-0
-```
+https://github.com/AigulKh/MD-Code_generator/wiki/Examples-of-generated-programs
