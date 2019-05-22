@@ -94,11 +94,9 @@ java -jar generate.jar '5 15 3 4 1'
 
 _<оператор>_ 
 
-![](https://pp.userapi.com/c850224/v850224478/14fc56/Pv5kpdsAzd4.jpg)
-
 Запуск программы: 
 ```
-java -jar generate.jar '4 15 3 4 1'
+java -jar generate.jar '6 5 3 2 1'
 ```
 
 Сгенерированная программа:
