@@ -12,6 +12,8 @@
 
 **~**  - дополнение (унарная операция)
 
+Пример:
+
 ![](https://pp.userapi.com/c850224/v850224478/14fc4f/p9I5mfvm3n0.jpg)
 
 Запуск программы: 
@@ -29,16 +31,18 @@ java -jar generate.jar '1 19 1 4 3 2 1 << >> | & * +'
 
 **if** (_<выражение>_) _<оператор 1>_ [**else** _<оператор 2>_]
 
+Пример:
+
 ![](https://pp.userapi.com/c850224/v850224478/14fc5d/mZhJ3_IlsCo.jpg)
 
 Запуск программы: 
 ```
-java -jar generate.jar '2 10 2 3 1'
+java -jar generate.jar '2 1 4 6 4'
 ```
 
 Сгенерированная программа:
 
-![](https://pp.userapi.com/c855228/v855228851/4b8ae/OSGeNUoqTAw.jpg)
+![](https://sun9-17.userapi.com/c855220/v855220874/51420/GXKS3fVq0Ww.jpg)
 
 ***
 
@@ -66,25 +70,36 @@ java -jar generate.jar '2 10 2 3 1'
 
 **do** _<оператор>_ **while (**_<выражение>_**);** 
 
+Пример:
+
 ![](https://pp.userapi.com/c850224/v850224478/14fc56/Pv5kpdsAzd4.jpg)
 
 Запуск программы: 
 ```
-java -jar generate.jar '4 15 3 4 1'
+java -jar generate.jar '4 13 6 7 3'
 ```
 
 Сгенерированная программа:
 
-![](https://pp.userapi.com/c844520/v844520851/20a01a/xSGK2sECEkU.jpg)
+![](https://sun9-31.userapi.com/c848632/v848632874/19d059/c_pIEZkiptQ.jpg)
 
 Запуск программы: 
 ```
-java -jar generate.jar '5 15 3 4 1'
+java -jar generate.jar '5 12 4 4 3'
 ```
 
 Сгенерированная программа:
 
-![](https://pp.userapi.com/c848632/v848632851/193fa7/KpAf6LsGUrE.jpg)
+![](https://pp.userapi.com/c854216/v854216874/533e5/uRQh6ooRwmM.jpg)
+
+Запуск программы: 
+```
+java -jar generate.jar '5 4 4 4 3'
+```
+
+Сгенерированная программа:
+
+![](https://sun9-26.userapi.com/c856032/v856032874/5361b/lWDkcpMZCCU.jpg)
 
 ***
 
@@ -96,9 +111,9 @@ _<оператор>_
 
 Запуск программы: 
 ```
-java -jar generate.jar '6 5 3 2 1'
+java -jar generate.jar '6 18 6 5 3'
 ```
 
 Сгенерированная программа:
 
-![](https://pp.userapi.com/c850128/v850128851/13f4ee/HRWM5uBfIgc.jpg)
+![](https://pp.userapi.com/c850132/v850132874/156881/-VKT1HAN7_k.jpg)
