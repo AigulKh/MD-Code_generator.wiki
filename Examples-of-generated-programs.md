@@ -68,12 +68,25 @@ java -jar generate.jar '1 19 1 4 3 2 1 << >> | & * +'
 
 Запуск программы: 
 ```
-java -jar generate.jar '2 1 4 6 4'
+java -jar generate.jar '2 2 4 4 5 3' #if
+```
+
+или
+
+```
+/get_source?task=2&rand_seed=2&variables_num=4&arguments_num=4&printf_num=5&nesting_level=3
 ```
 
 Сгенерированная программа:
 
-![](https://sun9-17.userapi.com/c855220/v855220874/51420/GXKS3fVq0Ww.jpg)
+![](https://pp.userapi.com/c850332/v850332135/1a0fbb/8i-Otc5vxg0.jpg)
+
+Результат работы программы:
+
+```
+[else - 2]
+[if - 4]
+```
 
 ***
 
@@ -107,30 +120,90 @@ java -jar generate.jar '2 1 4 6 4'
 
 Запуск программы: 
 ```
-java -jar generate.jar '4 13 6 7 3'
+java -jar generate.jar '4 3 5 5 5 3' #while
+```
+
+или
+
+```
+/get_source?task=4&rand_seed=3&variables_num=5&arguments_num=5&printf_num=5&nesting_level=3
 ```
 
 Сгенерированная программа:
 
-![](https://sun9-31.userapi.com/c848632/v848632874/19d059/c_pIEZkiptQ.jpg)
+![](https://pp.userapi.com/c858432/v858432191/295b8/A1NErczutlc.jpg)
+
+Результат выполнения программы:
+```
+[while - 2]
+[while - 5]
+[while - 5]
+[while - 5]
+[while - 5]
+[while - 5]
+[while - 5]
+```
 
 Запуск программы: 
 ```
-java -jar generate.jar '5 12 4 4 3'
+java -jar generate.jar '5 1 4 4 6 4' #dowhile
+```
+
+или
+
+```
+/get_source?task=5&rand_seed=1&variables_num=4&arguments_num=4&printf_num=6&nesting_level=4
 ```
 
 Сгенерированная программа:
 
-![](https://pp.userapi.com/c854216/v854216874/533e5/uRQh6ooRwmM.jpg)
-
-Запуск программы: 
 ```
-java -jar generate.jar '5 4 4 4 3'
+#include <stdbool.h>
+#include <stdio.h>
+
+int main() {
+  bool a = false;
+  int b = 4;
+  do {
+    a = !a;
+    printf("[do while - 1]\n");
+    bool c = true;
+    float d = 5 * 2 + 6.1 - 1.6;
+    do {
+      b--;
+      printf("[do while - 2]\n");
+    } while (b > d);
+  } while (!a);
+  do {
+    a = !a;
+    printf("[do while - 3]\n");
+    break;
+    do {
+      a = !a;
+      printf("[do while - 4]\n");
+      return 0;
+    } while (a);
+  } while (a);
+  do {
+    a = !a;
+    printf("[do while - 5]\n");
+    do {
+      a = !a;
+      printf("[do while - 6]\n");
+    } while (a);
+  } while (a);
+  return 0;
+}
 ```
 
-Сгенерированная программа:
-
-![](https://sun9-26.userapi.com/c856032/v856032874/5361b/lWDkcpMZCCU.jpg)
+Результат выполнения программы:
+```
+[do while - 1]
+[do while - 2]
+[do while - 3]
+[do while - 5]
+[do while - 6]
+```
 
 ***
 
@@ -142,9 +215,39 @@ _<оператор>_
 
 Запуск программы: 
 ```
-java -jar generate.jar '6 18 6 5 3'
+java -jar generate.jar '6 18 6 3 5 3 5' #for
+```
+
+или
+
+```
+/get_source?task=6&rand_seed=18&variables_num=6&arguments_num=3&printf_num=5&nesting_level=3&size=5
 ```
 
 Сгенерированная программа:
 
-![](https://pp.userapi.com/c850132/v850132874/156881/-VKT1HAN7_k.jpg)
+![](https://pp.userapi.com/c851416/v851416191/17d913/Bhn0wdZDNSs.jpg)
+
+Результат выполнения программы:
+```
+[for - 1] 0
+[for - 1] 1
+[for - 1] 2
+[for - 1] 3
+[for - 1] 4
+[for - 2] 0
+[for - 2] 1
+[for - 2] 2
+[for - 2] 3
+[for - 2] 4
+[for - 3] 0
+[for - 3] 1
+[for - 3] 2
+[for - 3] 3
+[for - 3] 4
+[for - 5] 0
+[for - 5] 1
+[for - 5] 2
+[for - 5] 3
+[for - 5] 4
+```
