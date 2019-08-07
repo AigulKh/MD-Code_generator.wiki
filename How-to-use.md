@@ -25,7 +25,7 @@ https://kotlinlang.org/docs/tutorials/command-line.html
 ### Запуск kotlin приложения:
 Скомпилируйте и запустите kotlin приложение через терминал:
 ```
-kotlinc src/generate.kt -include-runtime -d generate.jar
+kotlinc src/ProgramParameters.kt src/Program.kt src/generate.kt -include-runtime -d generate.jar
 java -jar generate.jar '<параметры программы>'
 ```
 Сгенерированная программа выводится в терминал, так же сохраняется в директории Code_generate (func.c).
