@@ -14,21 +14,15 @@ https://kotlinlang.org/docs/tutorials/command-line.html
 ***
 
 ## Запуск
-### Запуск bash скрипта:
-Запустите bash скрипт через терминал:
-> ./run.sh
+### 
 
-Сгенерированная программа выводится в терминал, так же сохраняется в директории Code_generate (func.c), затем запускается, в терминале выводятся результаты работы программы.
-
-Входные данные можно менять в run.sh в # строке (java -jar generate.jar '_<параметры программы>_')
-
-### Запуск kotlin приложения:
+### Запуск генератора посредством терминала
 Скомпилируйте и запустите kotlin приложение через терминал:
 ```
-kotlinc src/ProgramParameters.kt src/Program.kt src/generate.kt -include-runtime -d generate.jar
-java -jar generate.jar '<параметры программы>'
+kotlinc src/terminal_alphabet.kt src/ProgramParameters.kt src/Program.kt src/RandList.kt src/Generator.kt src/main.kt -include-runtime -d generator.jar
+java -jar generator.jar '<параметры программы>'
 ```
-Сгенерированная программа выводится в терминал, так же сохраняется в директории Code_generate (func.c).
+Сгенерированная программа сохранится в директории Code_generate (func.c).
 
 ***
 
