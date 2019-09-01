@@ -219,7 +219,9 @@ _<оператор>_
 
 или
 
-`/get_source?task=6&rand_seed=0&variables_num=10&arguments_num=3&printf_num=2&nesting_level=3&size=10`
+```
+/get_source?task=6&rand_seed=0&variables_num=10&arguments_num=3&printf_num=2&nesting_level=3&size=10
+```
 
 Сгенерированная программа:
 
@@ -238,7 +240,9 @@ _<оператор>_
 
 или
 
-`/get_source?task=6&rand_seed=1&variables_num=10&arguments_num=3&printf_num=5&nesting_level=3&size=7`
+```
+/get_source?task=6&rand_seed=1&variables_num=10&arguments_num=3&printf_num=5&nesting_level=3&size=7
+```
 
 Сгенерированная программа:
 
@@ -256,7 +260,9 @@ _<оператор>_
 
 или
 
-`/get_source?task=6&rand_seed=2&variables_num=10&arguments_num=3&printf_num=7&nesting_level=6&size=3`
+```
+/get_source?task=6&rand_seed=2&variables_num=10&arguments_num=3&printf_num=7&nesting_level=6&size=3
+```
 
 Сгенерированная программа:
 
