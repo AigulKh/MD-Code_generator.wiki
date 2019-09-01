@@ -214,40 +214,100 @@ int main() {
 _<оператор>_ 
 
 Запуск программы: 
-```
-java -jar generate.jar '6 18 6 3 5 3 5' #for
-```
+
+`java -jar generator.jar '6 0 10 3 2 3 10' #for`
 
 или
 
-```
-/get_source?task=6&rand_seed=18&variables_num=6&arguments_num=3&printf_num=5&nesting_level=3&size=5
-```
+`/get_source?task=6&rand_seed=0&variables_num=10&arguments_num=3&printf_num=2&nesting_level=3&size=10`
 
 Сгенерированная программа:
 
-![](https://pp.userapi.com/c851416/v851416191/17d913/Bhn0wdZDNSs.jpg)
+![](https://sun9-46.userapi.com/c855624/v855624977/d8d9f/x-lpxsaf89Y.jpg)
 
 Результат выполнения программы:
 ```
-[for - 1] 0
-[for - 1] 1
 [for - 1] 2
-[for - 1] 3
-[for - 1] 4
+[for - 1] 1
+[for - 1] 0
+```
+
+Запуск программы: 
+
+`java -jar generator.jar '6 1 10 3 5 3 7' #for`
+
+или
+
+`/get_source?task=6&rand_seed=1&variables_num=10&arguments_num=3&printf_num=5&nesting_level=3&size=7`
+
+Сгенерированная программа:
+
+![](https://sun9-21.userapi.com/c855216/v855216977/e0a99/vwKrjTVSsSk.jpg)
+
+Результат выполнения программы:
+```
+[for - 1] 5
 [for - 2] 0
-[for - 2] 1
-[for - 2] 2
-[for - 2] 3
-[for - 2] 4
-[for - 3] 0
+```
+
+Запуск программы: 
+
+`java -jar generator.jar '6 2 10 3 7 6 3' #for`
+
+или
+
+`/get_source?task=6&rand_seed=2&variables_num=10&arguments_num=3&printf_num=7&nesting_level=6&size=3`
+
+Сгенерированная программа:
+
+```
+#include <stdbool.h>
+#include <stdio.h>
+
+int main() {
+  int a = 5.1;
+  bool b = false && false && true;
+  for (size_t s_ = 5; s_ >= 1; s_ -= 3) {
+    printf("[for - 1] %li\n", s_ * a);
+    break;
+    float c = 3.2 - 4.1;
+    for (size_t g_ = 4; g_ > 2; --g_) {
+      printf("[for - 2] %li\n", g_ / a);
+      continue;
+    }
+  }
+  int d = 1 % 4;
+  for (size_t a_ = 1; a_ < 2; a_--) {
+    printf("[for - 3] %li\n", a_);
+  }
+  bool e = !b;
+  bool f = !b;
+  for (a; a < 5; a++) {
+    printf("[for - 4] %i\n", a);
+    continue;
+    bool g = true;
+    for (size_t v_ = 3; v_ >= 3; v_--) {
+      printf("[for - 5] %li\n", v_);
+      continue;
+    }
+  }
+  bool h = false || false || false;
+  for (size_t r_ = 4; r_ > 3; r_ -= 6) {
+    printf("[for - 6] %li\n", r_ + d);
+    break;
+    int i = a % 1;
+    for (a; a < 6; a += 5) {
+      printf("[for - 7] %i\n", a);
+    }
+  }
+  return 0;
+}
+```
+
+Результат выполнения программы:
+```
+[for - 1] 25
 [for - 3] 1
-[for - 3] 2
-[for - 3] 3
-[for - 3] 4
-[for - 5] 0
-[for - 5] 1
-[for - 5] 2
-[for - 5] 3
-[for - 5] 4
+[for - 3] 0
+[for - 6] 5
 ```
