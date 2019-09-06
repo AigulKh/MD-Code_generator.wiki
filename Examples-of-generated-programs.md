@@ -38,7 +38,7 @@ _Использование оператора минус (-) может при�
 
 Запуск программы: 
 ```
-java -jar generate.jar '1 19 1 4 3 2 1 << >> | & * +'
+java -jar generator.jar '1 19 1 4 3 2 1 << >> | & * +'
 ```
 
 Сгенерированная программа:
@@ -68,7 +68,7 @@ java -jar generate.jar '1 19 1 4 3 2 1 << >> | & * +'
 
 Запуск программы: 
 ```
-java -jar generate.jar '2 2 4 4 5 3' #if
+java -jar generator.jar '2 2 4 4 5 3' #if
 ```
 
 или
@@ -104,6 +104,89 @@ java -jar generate.jar '2 2 4 4 5 3' #if
 
 **}** 
 
+Запуск программы:
+
+```
+java -jar generator.jar '3 0 7 2 3 5 5'
+```
+
+или
+
+```
+/get_source?task=3&rand_seed=0&variables_num=7&arguments_num=2&switch_num=3&case_num=5&nesting_level=5
+```
+
+Сгенерированная программа:
+
+```
+#include <stdbool.h>
+#include <stdio.h>
+
+int main() {
+  bool a = true || true;
+  int b = 1.5;
+  int c = 2.6;
+  float d = 6.6 * 1;
+  float e = b / d;
+  float f = b;
+  float g = 5;
+  switch (b) {
+  case 0:
+    printf("[switch - 1]\n");
+    break;
+  default:
+    switch (b) {
+    case 1:
+      printf("[switch - 2]\n");
+      break;
+    default:
+      switch (b) {
+      case 6:
+        printf("[switch - 3]\n");
+        break;
+      default:
+        printf("[switch - 4]\n");
+        break;
+      }
+      printf("[switch - 5]\n");
+      break;
+    }
+    printf("[switch - 6]\n");
+    break;
+  }
+  return 0;
+}
+```
+
+Результат выполнения программы:
+
+```
+[switch - 2]
+[switch - 6]
+```
+
+Запуск программы:
+
+```
+java -jar generator.jar '3 7 8 7 1 7 6'
+```
+
+или
+
+```
+/get_source?task=3&rand_seed=7&variables_num=8&arguments_num=7&switch_num=1&case_num=7&nesting_level=6
+```
+
+Сгенерированная программа:
+
+![](https://sun9-24.userapi.com/c858216/v858216624/69775/H1531K84D5M.jpg)
+
+Результат выполнения программы:
+
+```
+[switch - 3]
+```
+
 ***
 
 **Цикл с предусловием**
@@ -120,7 +203,7 @@ java -jar generate.jar '2 2 4 4 5 3' #if
 
 Запуск программы: 
 ```
-java -jar generate.jar '4 3 5 5 5 3' #while
+java -jar generator.jar '4 3 5 5 5 3' #while
 ```
 
 или
@@ -131,22 +214,17 @@ java -jar generate.jar '4 3 5 5 5 3' #while
 
 Сгенерированная программа:
 
-![](https://pp.userapi.com/c858432/v858432191/295b8/A1NErczutlc.jpg)
+![](https://sun9-3.userapi.com/c858220/v858220624/64057/8gLzB1cY8H0.jpg)
 
 Результат выполнения программы:
 ```
-[while - 2]
-[while - 5]
-[while - 5]
-[while - 5]
-[while - 5]
-[while - 5]
-[while - 5]
+[while - 4]
+[while - 5] (зацикливается)
 ```
 
 Запуск программы: 
 ```
-java -jar generate.jar '5 1 4 4 6 4' #dowhile
+java -jar generator.jar '5 1 4 4 6 4' #dowhile
 ```
 
 или
@@ -167,30 +245,32 @@ int main() {
   do {
     a = !a;
     printf("[do while - 1]\n");
-    bool c = true;
-    float d = 5 * 2 + 6.1 - 1.6;
+    continue;
+    int c = 4.5;
     do {
-      b--;
+      a = !a;
       printf("[do while - 2]\n");
-    } while (b > d);
+      continue;
+      float d = 5 % 2;
+      do {
+        printf("[do while - 3, %i]\n", --b);
+        continue;
+      } while (b >= d);
+    } while (a);
   } while (!a);
   do {
     a = !a;
-    printf("[do while - 3]\n");
-    break;
+    printf("[do while - 4]\n");
+    continue;
     do {
       a = !a;
-      printf("[do while - 4]\n");
-      return 0;
-    } while (a);
-  } while (a);
-  do {
-    a = !a;
-    printf("[do while - 5]\n");
-    do {
-      a = !a;
-      printf("[do while - 6]\n");
-    } while (a);
+      printf("[do while - 5]\n");
+      do {
+        a = !a;
+        printf("[do while - 6]\n");
+        break;
+      } while (!a);
+    } while (!a);
   } while (a);
   return 0;
 }
@@ -199,10 +279,7 @@ int main() {
 Результат выполнения программы:
 ```
 [do while - 1]
-[do while - 2]
-[do while - 3]
-[do while - 5]
-[do while - 6]
+[do while - 4]
 ```
 
 ***
