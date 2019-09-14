@@ -17,7 +17,9 @@ https://kotlinlang.org/docs/tutorials/command-line.html
 В результате работы генератора будут созданы файлы program.c, содержащий сгенерированную программу, и файл program_result.txt, содержащий результат выполнения программы. 
 
 ### Запуск генератора посредством терминала (без сервера)
-Скомпилируйте и запустите kotlin приложение через терминал:
+В main файле закомментируйте 1 и 11 строки и раскомментируйте строки 4-8 и 13-27.
+
+Затем скомпилируйте и запустите kotlin приложение через терминал:
 ```
 kotlinc src/terminal_alphabet.kt src/ProgramParameters.kt src/Program.kt src/RandList.kt src/Generator.kt src/main.kt -include-runtime -d generator.jar
 java -jar generator.jar 'параметры программы'
