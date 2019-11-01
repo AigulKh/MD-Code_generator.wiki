@@ -539,12 +539,13 @@ int main() {
 ***
 Пример:
 
-![](https://sun9-21.userapi.com/c857720/v857720316/cd0c2/2vctO8UIJUw.jpg)
+![](https://sun9-58.userapi.com/c855132/v855132316/1524c4/2pbirtM46l4.jpg)
+![](https://sun9-32.userapi.com/c854020/v854020316/148980/BcrAxlTAcBE.jpg)
+
 
 ***
 Задание на указатели - 9
 ***
 Пример:
 
-![](https://sun9-58.userapi.com/c855132/v855132316/1524c4/2pbirtM46l4.jpg)
-![](https://sun9-32.userapi.com/c854020/v854020316/148980/BcrAxlTAcBE.jpg)
+![](https://sun9-21.userapi.com/c857720/v857720316/cd0c2/2vctO8UIJUw.jpg)
