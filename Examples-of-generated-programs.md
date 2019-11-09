@@ -549,6 +549,11 @@ int main() {
 
 ![](https://sun9-25.userapi.com/c855436/v855436972/15b3e9/U_CczdFYtr4.jpg)
 
+Запуск программы: 
+```
+java -jar generator.jar '8 variant_0 6 7 5 7'
+```
+
 Сгенерированная программа:
 
 ```
