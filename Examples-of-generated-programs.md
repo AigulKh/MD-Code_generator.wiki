@@ -604,3 +604,17 @@ int main() {
 Пример:
 
 ![](https://sun9-21.userapi.com/c857720/v857720316/cd0c2/2vctO8UIJUw.jpg)
+
+![](https://sun9-2.userapi.com/c205716/v205716184/14eb/EPVUNLx7sB4.jpg)
+
+***
+Задание на указатели - 10
+***
+
+/get_source?task=10&rand_seed=variant_1&variables_num=6&arguments_num=3&printf_num=3
+
+![](https://sun9-68.userapi.com/c857524/v857524184/1138c4/oEDtTcKFSm4.jpg)
+
+/get_source?task=10&rand_seed=variant_2&variables_num=6&arguments_num=3&printf_num=3
+
+![](https://sun9-11.userapi.com/c204824/v204824184/14d6/zRSSBrACGMQ.jpg)
