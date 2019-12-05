@@ -5,7 +5,7 @@
 
 Первый запуск:
 
-Содержание адресной строки:
+Содержание адресной строки после запуска:
 
 > /get_source?task=4&rand_seed=variant_13&variables_num=6&arguments_num=4&while_num=7&nesting_level=3
 
@@ -65,7 +65,7 @@ int main() {
 
 Второй запуск (на тех же данных):
 
-Содержание адресной строки:
+Содержание адресной строки после запуска:
 
 > /get_source?task=4&rand_seed=variant_18&variables_num=6&arguments_num=4&while_num=7&nesting_level=3
 
