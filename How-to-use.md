@@ -1,6 +1,6 @@
 ## Установка
 
-Для использования данного инструмента потребуется установка Java, Kotlin, а так же clang-format.
+Для использования данного инструмента потребуется установка Java, Kotlin, gcc, а так же clang-format. Убедитесь, что в системе установлена система автоматической сборки проектов Gradle.
 
 Установка Java по ссылке: 
 https://www.digitalocean.com/community/tutorials/java-ubuntu-apt-get-ru
@@ -8,22 +8,40 @@ https://www.digitalocean.com/community/tutorials/java-ubuntu-apt-get-ru
 Установка Kotlin по ссылке:
 https://kotlinlang.org/docs/tutorials/command-line.html
 
+Установка gcc через терминал:
+> sudo apt update
+
+> sudo apt -y install gcc
+
 Установка clang-format через терминал:
 > sudo apt install clang-format
 
 ***
 
 ## Запуск
-В результате работы генератора будут созданы файлы program.c, содержащий сгенерированную программу, и файл program_result.txt, содержащий результат выполнения программы. 
 
-### Запуск генератора посредством терминала (без сервера)
-В main файле закомментируйте 1 и 11 строки и раскомментируйте строки 4-8, 13-27 и 30.
+### Запуск системы генерации возможен с помощью IntelliJ IDEA
 
-Затем скомпилируйте и запустите kotlin приложение через терминал:
-```
-kotlinc src/terminal_alphabet.kt src/ProgramParameters.kt src/Program.kt src/RandList.kt src/Generator.kt src/main.kt -include-runtime -d generator.jar
-java -jar generator.jar 'параметры программы'
-``` 
+### Запуск системы генерации через терминал
+> ./gradlew jar
 
-### Запуск генератора с сервером
-Для запуска генератора с сервером используйте IntelliJ IDEA;
+> ./gradlew run
+
+
+Также можно использовать docker образ (убедитесь, что в системе установлен docker):
+
+> newgrp docker
+
+> docker build -t c_syntax_teacher_image .
+
+> docker run -p 8080:8080 -t c_syntax_teacher_image
+
+Сборка проекта таким образом может оказаться долгой.
+
+Для завершения через другой терминал просмотрите запущенные контейнеры
+
+> docker ps
+
+и закройте запущенный контейнер по имени
+
+> docker kill _<container_name>_
