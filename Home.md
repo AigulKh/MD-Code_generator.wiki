@@ -384,3 +384,15 @@ int main() {
   return 0;
 }
 ```
+***
+#### Запрос **check_answer** - проверка ответа пользователя
+Например: check_answer?task=6&rand_seed=variant_18&variables_num=6&arguments_num=3&for_num=5&nesting_level=3&answer=[for - 1, 1][for - 1, 2][for - 2, 4][for - 4, 9]
+```
+Incorrect solution: 60% math
+
+correct solution:
+[for - 1, 1][for - 1, 2][for - 1, 3][for - 2, 4][for - 4, 6]
+
+student solution:
+[for - 1, 1][for - 1, 2][for - 2, 4][for - 4, 9]
+```
