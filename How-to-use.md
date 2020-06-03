@@ -23,9 +23,9 @@ https://kotlinlang.org/docs/tutorials/command-line.html
 ### Запуск системы генерации возможен с помощью IntelliJ IDEA
 
 ### Запуск системы генерации через терминал
-> ./gradlew jar
+> sudo ./gradlew jar
 
-> ./gradlew run
+> sudo ./gradlew run
 
 
 Также можно использовать docker образ (убедитесь, что в системе установлен docker):
